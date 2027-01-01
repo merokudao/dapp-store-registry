@@ -156021,6 +156021,36 @@
       "isListed": true,
       "chains": [137],
       "subCategory": "defi"
+    },
+    {
+      "name": "Bitpont",
+      "appUrl": "https://www.bitpont.com/",
+      "image": "https://www.bitpont.com/assets/bitpont-logo.png",
+      "description": "Compare swap and bridge routes, explore lending and staking markets in Earn, and prepare multisig treasury payments. Available actions depend on the network and wallet.",
+      "dappId": "bitpont.com",
+      "minAge": 18,
+      "isForMatureAudience": true,
+      "isSelfModerated": false,
+      "language": [
+        "en"
+      ],
+      "availableOnPlatform": [
+        "web"
+      ],
+      "listDate": "2026-12-26",
+      "isListed": true,
+      "category": "finance",
+      "tags": [
+        "swap",
+        "bridge",
+        "earn",
+        "treasury"
+      ],
+      "chains": [
+        1,
+        137
+      ],
+      "privacyPolicyUrl": "https://www.bitpont.com/privacy/"
     }
   ],
   "featuredSections": [
