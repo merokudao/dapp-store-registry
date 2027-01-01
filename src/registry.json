@@ -156025,9 +156025,7 @@
     {
       "name": "Bitpont",
       "appUrl": "https://www.bitpont.com/",
-      "images": {
-        "logo": "https://www.bitpont.com/assets/bitpont-logo.png"
-      },
+      "image": "https://www.bitpont.com/assets/bitpont-logo.png",
       "description": "Compare swap and bridge routes, explore lending and staking markets in Earn, and prepare multisig treasury payments. Available actions depend on the network and wallet.",
       "dappId": "bitpont.com",
       "minAge": 18,
